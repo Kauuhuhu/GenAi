@@ -1,0 +1,10 @@
+{
+  "_note": "SAMPLE dates for testing. Replace with the official academic calendar. Date format is YYYY-MM-DD. Past dates are hidden automatically and the 5 nearest upcoming ones are shown.",
+  "events": [
+    { "date": "2026-12-18", "title": "Mid-semester exams begin",       "type": "Exam" },
+    { "date": "2026-12-24", "title": "Internal assessment marks out",  "type": "Results" },
+    { "date": "2026-12-25", "title": "Christmas holiday",              "type": "Holiday" },
+    { "date": "2027-01-05", "title": "Classes resume after break",     "type": "Classes" },
+    { "date": "2027-01-15", "title": "Project submission deadline",    "type": "Deadline" }
+  ]
+}

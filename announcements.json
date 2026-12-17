@@ -1,0 +1,10 @@
+{
+  "_note": "The Home page shows the FIRST announcement in this list. 'link' can be a page like #/academics or a full https:// address.",
+  "announcements": [
+    {
+      "text": "Welcome to IndieIU! New tools are being added step by step.",
+      "buttonLabel": "See all tools",
+      "link": "#/tools"
+    }
+  ]
+}
